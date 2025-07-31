@@ -1,0 +1,27 @@
+*!for convert to .s to .o:
+* nasm -f elf64 file.s -o file.o
+
+*!for convert to .o to program:
+* ld file.o -o programName
+
+*! command for see valid debug format
+* nasm -f elf64 -y
+
+*! convert to.s to .o with for debugging
+*? for convert file.o debugging format to prog this is the same cmd as for normal format
+* nasm -f elf64 -g -F dwarf file.s -o file.o
+
+*! start debugging
+* gdb programName
+
+*! on gdb start on label _start
+* b _start
+
+*! on gdb starting progam
+* r
+
+*! on gdb see info on registers
+* i r
+
+*! on gdb going to next step
+* s

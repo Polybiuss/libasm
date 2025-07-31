@@ -1,0 +1,69 @@
+/* *
+*
+*!
+*?
+*/
+
+*! PROCESSOR
+* ENIAC Electronic Numerical Integrator And Computer (pas en binaire mais en decimal)
+* transistor (1947), circuit integre (1958)
+* intel 4004 (1971) premier microprocesseur
+* intel 8080 (1974) premier microprocesseur utilisable dans une unite centrale
+
+*? Modele de Von neuman
+* Reference pour un ordinateur a programme enregistre (pas de programme externe)
+* -Unite arithmetique et logique (UAL)
+* -unite de controle
+* -memoire
+* -entrees/sortie
+
+* Le processor correspond a l'Unite de controle et UAL qui elle meme contient l'accumulateur
+
+*! Caracteristique d'un processor
+*? - Architecture
+* - le nombre de tansistors et la taille de gravure (en nanometre) augmente la complexite de l'architecture, des calculs realisable, sa puissance
+* - 
+*? - Nombre de coeurs
+* -
+*? - Memoire cache
+* -
+*? - Frequence d'horloge
+* -
+
+*! Niveaux materiels
+*? - Architecture externe (pratique pour programmation en assembleur)
+* -
+*? - Architecture interne (microarchitecture)
+* - Generalements associee a une famille ou une generation de processeurs, elle decrit son fonctionnement materiels
+** - unite de controle
+** - UAL
+** - registres 
+*? - Logique electronique numerique
+* - Ensemble de regles logiques, d'outils de calcul et concept pour analyser et concevoir des systemes numeriques
+* - portes logiques circuit avec portes de logiques avec un boolean V(true) et F(false) :
+* - Portes YES : 
+** - si IN est V OUT est V, si IN est F OUT F
+* - Portes NOT : 
+** - IN: V => OUT: F | IN: F => OUT: V
+* - Portes AND(contient deux IN(IN1 IN2)) :
+** - IN1: V, IN2: V => OUT: V
+** - IN1: F, IN2: F => OUT: F
+** - IN1: V, IN2: F => OUT: F
+** - IN1: F, IN2: V => OUT: F
+* - Portes OR :  
+** - IN1: V, IN2: V => OUT: V
+** - IN1: F, IN2: F => OUT: F
+** - IN1: V, IN2: F => OUT: V 
+** - IN1: F, IN2: V => OUT: V
+* - Portes XOR :
+** - IN1: V, IN2: V => OUT: F
+** - IN1: F, IN2: F => OUT: F
+** - IN1: V, IN2: F => OUT: V
+** - IN1: F, IN2: V => OUT: V
+*
+* - il y aussi d'autres circuit : 
+** - codeurs/ decodeurs
+** - multiplexeurs/demultiplexeurs
+** - bascules (Rd, JK, D..)
+** - compteurs
+** - registres(petite memoires de faible capacites)

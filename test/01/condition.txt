@@ -1,0 +1,14 @@
+CONDITIONS
+----------------------------------------
+
+cmp <value1>, <value2>	: comparaison de valeur numeriques
+jmp <label>				: saut inconditionnel jump jusqu'au label
+
+je <label>				: jump if equal, effectue un saut si A est egal a B
+jne <label>				: jump if not equal, effectue un saut si A est different a B
+
+jg <label>				: jump if greater, effectue un saut si A strictement superieur a B
+jl <label>				: jump if lower, effectue un saut si A strictement inferieur a B
+
+jge <label>				: jump if greater or equal, effectue un saut si A est superieur ou egale a B
+jle <label>				: jump if lower or equal, effectue un saut si A est inferieur ou egale a B 

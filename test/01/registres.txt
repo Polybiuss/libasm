@@ -1,0 +1,46 @@
+/*
+*!
+*?
+**
+*/
+
+*! Registre
+* - petit emplacement memoire interne au processeur tres rapide
+*? Particularites
+*? quel registres ?
+* - accessible ou non par l'utilisateur
+* - specifique ou generaux
+*? qulle taille
+* - selon le precessor(taille du bus)
+
+*? composition physique
+* - memoire statique (SRAM)
+* - Banc de registres (registres rassemble) cadence avec l'horloge
+
+
+*? Les differents types de registres
+* - r0 [R (64 bits)| E (32bits)]AX (AH(8bits) + AL(8bits)): accumulateur (pour les operations arithmetique, appel systeme et le return)
+* - r1 [R (64 bits)| E (32bits)]CX (CH(8bits) + CL(8bits)): compteurs (iteration boucle par convention)
+* - r2 [R (64 bits)| E (32bits)]DX (DH(8bits) + DL(8bits)): Donnees (extension de l'accumulateur)
+* - r3 [R (64 bits)| E (32bits)]BX (BH(8bits) + BL(8bits)): Base (pour le decalage)
+* - r4 [R (64 bits)| E (32bits)]SP() : Pointeur de pile
+* - r5 [R (64 bits)| E (32bits)]BP() : Pointeur de base
+* - r6 [R (64 bits)| E (32bits)]SI() : indice source
+* - r7 [R (64 bits)| E (32bits)]DI() : indice destination
+
+* - l'evolution de la taille adressable entraine une extension de la taille des registres
+
+*! important pour l'assembleur
+*? section bss allocation de donnees
+* - suffixe [b] (BYTE) = allocation 8 bits;
+* - suffixe [w] (WORD) = allocation 16 bits;
+* - suffixe [d] (DOUBLE WORD) = allocation 32 bits;
+* - suffixe [q] (QUADRUPLE WORD) = allocation 64 bits;
+
+*! registres pour parametres de fonctions pour CH
+* - first arg : rdi(64), edi(32), di(16), dil(8)
+* - second arg : rsi(64), esi(32), si(16), sil(8)
+* - third arg : rdx(64), edx(32), dx(16), dl(8)
+* - fourth arg : rcx(64), ecx(32), cx(16), cl(8)
+* - fifth arg : r8(64), r8d(32), r8w(16), r8b(8)
+* - sixth arg : r9(64), r9d(32), r9w(16), r9b(9)
