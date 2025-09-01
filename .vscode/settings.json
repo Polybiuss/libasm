@@ -1,0 +1,7 @@
+{
+	"files.associations": {
+		"*.tpp": "cpp",
+		"*.s": "nasm",
+		"errno.h": "c"
+	}
+}
